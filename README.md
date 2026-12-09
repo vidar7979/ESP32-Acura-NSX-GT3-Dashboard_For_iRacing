@@ -5,6 +5,15 @@
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow)
 
+
+## Dashboard Preview
+
+![Acura NSX GT3 Dashboard](images/Dashboard_Reference.webp)
+
+*Acura NSX GT3 inspired dashboard design with
+16 external RPM shift LEDs.*
+
+
 ## 1. Introduction
 
 This project is an ESP32-based racing dashboard
@@ -36,8 +45,12 @@ future integration of live iRacing telemetry.
 
 ## 3. Hardware
 
-| Component | Specification |
+
+### ESP32 Display Board
+
+| Front View | Rear View |
 |---|---|
+| ![Front](images/ESP32_Board_Front.jpg) | ![Rear](images/ESP32_Board_Back.jpg) |
 | Microcontroller | ESP32-32E |
 | Display | 2.8-inch TFT LCD |
 | Display driver | ILI9341 |
